@@ -24,7 +24,7 @@ From Linux desktop utilities to modern web platforms, every VTS project follows 
 > 💡 *Software should serve the user, not the system.*
 
 VTS offers a comprehensive suite of services, including custom software, web hosting, and technology consulting.  
-As the parent organization behind **[SHRTX](https://shrtx.in)** and **[AV Techguides](https://avtechguides.com)**, VTS blends innovation with reliability — empowering individuals and businesses to grow through technology.
+As the parent organization behind **[SHRTX](https://shrtx.in)**, **[Pincode Directory](https://pincode.shrtx.in)**, **[SHRTX Community](https://discuss.shrtx.in)** and **[SHRTX Apps](https://shrtx.app)** VTS blends innovation with reliability - empowering individuals and businesses to grow through technology.
 
 ---
 
@@ -54,7 +54,7 @@ An educational initiative by VTS focused on tutorials, system administration, an
 
 ### 👤 Founder
 
-**[Vishwanath (Vishu) Tiwari](https://shrtx.in/vishu)**  
+**[Vishwanath (Vishu) Tiwari](https://shrtx.in/about)**  
 Systems Administrator · Indie Developer · Blogger  
 📍 Based in Lucknow, India  
 
@@ -63,9 +63,9 @@ Systems Administrator · Indie Developer · Blogger
 ### 💬 Connect
 
 <p align="center">
-  <a href="https://vts.shrtx.in"><img src="https://img.shields.io/badge/Website-vts.shrtx.in-blue?style=for-the-badge"></a>
+  <a href="https://vishwanathtec.trade"><img src="https://img.shields.io/badge/Website-vishwanathtec.trade-blue?style=for-the-badge"></a>
   <a href="https://github.com/vishwanathtec"><img src="https://img.shields.io/badge/GitHub-vishwanathtec-black?style=for-the-badge&logo=github"></a>
-  <a href="mailto:info@vts.shrtx.in"><img src="https://img.shields.io/badge/Email-info@vts.shrtx.in-red?style=for-the-badge"></a>
+  <a href="mailto:info@vishwanathtec.trade"><img src="https://img.shields.io/badge/Email-info@vishwanathtec.trade-red?style=for-the-badge"></a>
   <a href="https://x.com/vishwanathtec"><img src="https://img.shields.io/badge/X-@vishwanathtec-1DA1F2?style=for-the-badge&logo=x"></a>
   <a href="https://facebook.com/vishwanathtec"><img src="https://img.shields.io/badge/Facebook-vishwanathtec-1877F2?style=for-the-badge&logo=facebook"></a>
   <a href="https://www.linkedin.com/company/vishwanathtec"><img src="https://img.shields.io/badge/Linkedin-vishwanathtec-1877F2?style=for-the-badge&logo=LinkedIn"></a>
@@ -74,7 +74,7 @@ Systems Administrator · Indie Developer · Blogger
 ---
 
 <p align="center">
-  <b>Maintained by <a href="https://vts.shrtx.in">Vishwanath Tec Systems (VTS)</a></b><br>
+  <b>Maintained by <a href="https://vishwanathtec.trade">Vishwanath Tec Systems (VTS)</a></b><br>
   <sub>Privacy · Simplicity · Performance</sub><br>
   <sub>© 2021–Present Vishwanath Tec Systems. All rights reserved.</sub>
 </p>
