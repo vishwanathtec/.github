@@ -34,7 +34,7 @@ As the parent organization behind **[SHRTX](https://shrtx.in)**, **[Pincode Dire
 A lightweight, privacy-friendly ChatGPT launcher for Linux that runs directly through your existing browser.  
 No API keys. No Electron. No telemetry.
 
-#### ⚙️ [SHRTX](https://shrtx.in)
+#### ⚙️ [SHRTX Web Utilities](https://shrtx.in)
 A collection of fast, privacy-first web tools designed to simplify online work.  
 Everything runs locally in your browser - no logins, no server uploads, no data collection.
 
