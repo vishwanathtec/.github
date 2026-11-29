@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishwanathtec/.github/main/VTS_Logo_Kit/vts-dark-bg.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishwanathtec/.github/main/VTS_Logo_Kit/vts-logo.png">
-    <img src="https://raw.githubusercontent.com/vishwanathtec/.github/main/VTS_Logo_Kit/vts-logo.png" width="100" alt="Vishwanath Tec Systems (VTS) Logo">
+    <img src="https://raw.githubusercontent.com/vishwanathtec/.github/main/VTS_Logo_Kit/VTS_Corporate_Banner.png" width="100" alt="Vishwanath Tec Systems (VTS) Logo">
   </picture>
 </p>
 
