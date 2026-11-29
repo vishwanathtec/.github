@@ -13,7 +13,7 @@
 <h1 align="center">Vishwanath Tec Systems (VTS)</h1>
 
 <p align="center">
-  <b>Architecting local-first, privacy-respecting software ecosystems, Linux utilities, and web engineering.</b>
+  <b>Architecting local-first, privacy-respecting software ecosystems, Linux desktop utilities, and client-side web tools.</b>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 
 **Vishwanath Tec Systems (VTS)** is a registered technology enterprise established in March 2021 in Lucknow, Uttar Pradesh, India. Directed and founded by **Vishwanath Tiwari**, VTS operates as the legal backbone, statutory holding entity, and engineering house behind the **SHRTX** software ecosystem and specialized computing utilities.
 
-We reject artificial software bloat, forced user telemetry, and unnecessary cloud dependencies. Our core philosophy is built upon:
+We reject artificial software bloat, forced user telemetry, and unnecessary cloud dependencies. Our core engineering philosophy:
 
 > 💡 **Pure Utility, Local Compute & Zero Surveillance.**  
 > *Software must respect human focus, hardware ownership, and confidential data boundaries.*
@@ -44,44 +44,38 @@ Official Portal: **[https://vishwanathtec.trade](https://vishwanathtec.trade)**
 
 ---
 
-## 🚀 Active Ecosystem Platforms
+## 🚀 Active Ecosystem Software & Platforms
+
+### 📱 [SHRTX ID Card Maker](https://play.google.com/store/apps/details?id=com.aistudio.shrtxidsuite.kdmwsp)
+*Professional Native Android Identity Badge Generator*
+- **Offline First & Privacy Guaranteed**: Generates high-resolution employee badges, student ID cards, visitor passes, and security credentials directly on device hardware.
+- **On-Device Canvas Pipeline**: Vector coordinate transformation and high-precision Skia rendering producing 300 DPI print-ready CMYK PDFs and PNG files.
+- **Zero Cloud Extraction**: Personnel rosters, photos, barcodes (Code 128, EAN-13), and QR codes stay entirely inside the local device sandbox with zero account requirements.
+
+### 📄 [SHRTX Docs Scanner](https://play.google.com/store/apps/details?id=app.shrtx.docs.scanner)
+*High-Precision On-Device Document Digitization Suite*
+- **Local Computer Vision**: Real-time quadrilateral contour detection, homography perspective warping, and shadow-removal filters running locally on Android processors.
+- **Confidential Document Handling**: Safely digitizes contracts, invoices, medical records, and certificates without uploading private imagery to external OCR servers.
+- **Multi-Page Compilation**: Rapid PDF assembly with flexible page reordering, contrast optimization, and instant export.
 
 ### 🌐 [SHRTX Web Utilities](https://shrtx.in)
-*Flagship Client-Side Browser Suite*
-- High-performance data, image, developer, and media utilities running locally inside user web browsers.
-- Powered by Astro v5, React 19, and Tailwind CSS v4 with zero server-side data extraction.
-
-### 📱 [SHRTX Apps](https://shrtx.app)
-*Privacy-First Android Application Ecosystem*
-- **[SHRTX ID Card Maker](https://play.google.com/store/apps/details?id=in.shrtx.idcardmaker)**: Native offline badge design engine generating print-ready 300 DPI CMYK cards from local rosters.
-- **[SHRTX Docs Scanner](https://play.google.com/store/apps/details?id=app.shrtx.docs.scanner)**: Edge-detecting on-device mobile document digitization suite producing crisp multi-page PDFs with zero cloud uploads.
+*Flagship Client-Side Browser Workspace*
+- High-performance developer formatters, cryptographic hashing, SVG optimization, CSV data cleaning, and media tools executed in-browser via Web Workers and HTML5 Canvas.
+- Built with Astro v5, React 19, and Tailwind CSS v4 with sub-second load times and zero server telemetry.
 
 ### 📮 [SHRTX Pincode](https://pincode.shrtx.in)
-*Indian Postal Directory & Developer REST API*
-- High-concurrency postal search engine indexing thousands of Indian post offices and delivery zones.
-- Built on Cloudflare Workers edge compute, Cloudflare D1 serverless SQLite, and Leaflet mapping.
+*Comprehensive Indian Postal Directory & REST API*
+- Search directory and developer API indexing thousands of post offices, delivery divisions, and PIN codes across India.
+- Deployed on Cloudflare Workers edge runtime and Cloudflare D1 serverless SQLite for ultra-low latency queries.
 
 ### 💬 [SHRTX Discuss](https://discuss.shrtx.in)
-*Independent Developer & Community Platform*
-- Transparent community proposal forum for software feedback, bug triage, and feature roadmaps.
-- Edge-rendered with Astro SSR and Cloudflare D1 with privacy-focused passwordless authentication.
+*Transparent Community & Developer Collaboration Hub*
+- Privacy-first forum for architectural proposals, issue triage, and ecosystem discussions with passwordless authentication.
 
 ### 🐧 [ChatGPT Desktop for Linux](https://github.com/vishwanathtec/ChatGPT-Desktop-Linux-VTS)
-*Lightweight Linux AI Launcher*
-- Standalone, frameless desktop window launcher for ChatGPT without Electron memory overhead or mandatory paid API tokens.
-- Distributed via universal AppImage, Debian (`.deb`), and Red Hat (`.rpm`) packages.
-
----
-
-## 🎨 Official Brand Identity & Assets
-
-The official brand identity assets are maintained in the [`VTS_Logo_Kit`](./VTS_Logo_Kit) directory:
-
-| Asset Variant | Dark Mode / Dark BG | Light Mode / Light BG | Monochrome |
-| :--- | :--- | :--- | :--- |
-| **Horizontal Lockup** | [`VTS-Horizontal-Dark.png`](./VTS_Logo_Kit/VTS-Horizontal-Dark.png) | [`VTS-Horizontal-Light.png`](./VTS_Logo_Kit/VTS-Horizontal-Light.png) | [`VTS-Horizontal-Monochrome.png`](./VTS_Logo_Kit/VTS-Horizontal-Monochrome.png) |
-| **Stacked Mark** | [`VTS-Stacked-Dark.png`](./VTS_Logo_Kit/VTS-Stacked-Dark.png) | [`VTS-Stacked-Light.png`](./VTS_Logo_Kit/VTS-Stacked-Light.png) | [`VTS-Stacked-Monochrome.png`](./VTS_Logo_Kit/VTS-Stacked-Monochrome.png) |
-| **App Icon / Avatar** | [`VTS-App-Icon-Dark.png`](./VTS_Logo_Kit/VTS-App-Icon-Dark.png) | [`VTS-App-Icon-Light.png`](./VTS_Logo_Kit/VTS-App-Icon-Light.png) | [`VTS-App-Icon-Mono-White.png`](./VTS_Logo_Kit/VTS-App-Icon-Mono-White.png) |
+*Lightweight Linux Desktop AI Launcher*
+- Distraction-free, native desktop window container for ChatGPT utilizing your system's existing browser runtime.
+- Zero Electron RAM bloat, zero API key requirements, and distributed as universal AppImage, `.deb`, and `.rpm` packages.
 
 ---
 
@@ -107,7 +101,7 @@ The official brand identity assets are maintained in the [`VTS_Logo_Kit`](./VTS_
 
 ---
 
-## 📬 Connect & Contact
+## 📬 Connect & Official Channels
 
 <p align="center">
   <a href="https://vishwanathtec.trade"><img src="https://img.shields.io/badge/Enterprise-vishwanathtec.trade-blue?style=for-the-badge"></a>
