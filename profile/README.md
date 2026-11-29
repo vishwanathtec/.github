@@ -48,25 +48,63 @@ Official Portal: **[https://vishwanathtec.trade](https://vishwanathtec.trade)**
 
 ### 📱 [SHRTX ID Card Maker](https://play.google.com/store/apps/details?id=com.aistudio.shrtxidsuite.kdmwsp)
 *Professional Native Android Identity Badge Generator*
-- **Offline First & Privacy Guaranteed**: Generates high-resolution employee badges, student ID cards, visitor passes, and security credentials directly on device hardware.
-- **On-Device Canvas Pipeline**: Vector coordinate transformation and high-precision Skia rendering producing 300 DPI print-ready CMYK PDFs and PNG files.
-- **Zero Cloud Extraction**: Personnel rosters, photos, barcodes (Code 128, EAN-13), and QR codes stay entirely inside the local device sandbox with zero account requirements.
+
+SHRTX ID Card Maker is a native Android productivity application engineered to design, customize, and produce high-resolution employee credentials, student identification badges, visitor passes, and institutional security cards without requiring cloud accounts, remote servers, or paid subscriptions. Built with an offline-first mindset, the application utilizes Android's hardware-accelerated Skia 2D rendering pipeline and vector coordinate transformations to generate print-ready 300 DPI CMYK PDF and PNG files directly on device silicon. 
+
+Organizations frequently handle sensitive personnel records including national identification numbers, blood groups, residential addresses, and emergency phone numbers. Traditional design tools upload these sensitive rosters to external cloud storage. SHRTX ID Card Maker guarantees that every roster entry, portrait crop, vector signature, and barcode remains strictly contained inside the sandboxed local storage of the smartphone.
+
+The application features pre-calibrated templates conforming to international standards, including CR80 credit card specifications (85.60 mm by 53.98 mm), vertical lanyard badges, and custom portrait cards. It integrates a local photo manipulation engine for cropping and contrast adjustment, local mathematical generation of Code 128, EAN-13, and QR symbologies, and a high-throughput CSV batch generator capable of rendering hundreds of custom identity badges in seconds.
+
+- **Package Name**: `com.aistudio.shrtxidsuite.kdmwsp`
+- **Platform**: Native Android (Kotlin, Skia Graphics, Room SQLite)
+- **Key Features**: CR80 standard layouts, offline 300 DPI PDF export, CSV roster bulk generation, on-device vector barcodes, 100% airplane mode capability.
+
+---
 
 ### 📄 [SHRTX Docs Scanner](https://play.google.com/store/apps/details?id=app.shrtx.docs.scanner)
 *High-Precision On-Device Document Digitization Suite*
-- **Local Computer Vision**: Real-time quadrilateral contour detection, homography perspective warping, and shadow-removal filters running locally on Android processors.
-- **Confidential Document Handling**: Safely digitizes contracts, invoices, medical records, and certificates without uploading private imagery to external OCR servers.
-- **Multi-Page Compilation**: Rapid PDF assembly with flexible page reordering, contrast optimization, and instant export.
+
+SHRTX Docs Scanner is a native Android utility that transforms physical paperwork, handwritten notes, legal contracts, business receipts, and academic certificates into pristine digital PDF files. Designed around strict privacy boundaries, the application executes every stage of document digitization on the device processor without routing camera frames or scanned assets through external cloud servers.
+
+The application features a lightweight computer vision pipeline optimized for rapid execution across budget, mid-range, and flagship Android chipsets. Real-time edge detection analyzes luminance gradients across the camera viewfinder to locate document borders against desks and tabletops. Once detected, a geometric homography perspective warping algorithm eliminates skew and flattens angled captures into rectilinear, top-down pages. Tailored post-processing shaders remove ambient shadows and optimize page contrast across four dedicated modes: high-contrast black and white for printed text, grayscale optimization for archives, vivid color enhancement for stamps and seals, and raw photographic fidelity.
+
+In addition to image processing, SHRTX Docs Scanner provides an on-device document management suite. Users can perform continuous multi-page scanning, reorder pages via drag-and-drop, rotate orientations, apply custom margins, and export password-protected PDFs with 128-bit encryption. The app also features completely local, on-device OCR supporting English and Devanagari (Hindi) scripts for instant text extraction without internet access.
+
+- **Package Name**: `app.shrtx.docs.scanner`
+- **Platform**: Native Android (Kotlin, Hardware-Accelerated Computer Vision)
+- **Key Features**: Real-time quadrilateral boundary detection, homography perspective correction, on-device OCR, multi-page PDF compilation, zero cloud transmission.
+
+---
 
 ### 🌐 [SHRTX Web Utilities](https://shrtx.in)
-*Flagship Client-Side Browser Workspace*
-- High-performance developer formatters, cryptographic hashing, SVG optimization, CSV data cleaning, and media tools executed in-browser via Web Workers and HTML5 Canvas.
-- Built with Astro v5, React 19, and Tailwind CSS v4 with sub-second load times and zero server telemetry.
+*Flagship Client-Side Browser Workspace with 17 Clusters and 500+ Tools*
+
+SHRTX Web Utilities is the flagship digital platform of the SHRTX ecosystem, accessible at `https://shrtx.in`. Built with Astro v5, React 19, and Tailwind CSS v4, the platform delivers high-performance developer, media, mathematical, and data conversion tools directly inside modern web browsers. The platform is organized into 17 distinct functional clusters hosting over 500 specialized tools, all engineered on the foundational principle of zero cloud telemetry and zero server uploads.
+
+Unlike conventional web utilities that require sending confidential files, server logs, API keys, or financial spreadsheets to remote servers for processing, SHRTX Web Utilities executes algorithmic operations locally on workstation hardware. By utilizing HTML5 Canvas, WebAssembly (WASM), and dedicated Web Workers, computationally demanding operations like format validation, cryptographic hashing, SVG optimization, Base64 conversion, CSV cleaning, and image compression occur entirely within local browser memory.
+
+The platform employs an eight-layer modular architecture that cleanly separates data registries, pure algorithmic engines, reactive application stores, interactive React islands, MDX content, dynamic routes, structured schema graphs, and Cloudflare edge delivery. This architecture delivers sub-second initial paint times worldwide, complete WCAG 2.1 AA accessibility compliance, and absolute privacy for developers and everyday users alike.
+
+- **Domain**: [https://shrtx.in](https://shrtx.in)
+- **Architecture**: Astro v5 Static Generation, React 19 Client Islands, Web Workers, WebAssembly
+- **Tool Catalog**: 17 clusters, 500+ tools including JSON validators, JWT decoders, SQL formatters, image converters, regex debuggers, and CSV transformers.
+
+---
 
 ### 📮 [SHRTX Pincode](https://pincode.shrtx.in)
-*Comprehensive Indian Postal Directory & REST API*
-- Search directory and developer API indexing thousands of post offices, delivery divisions, and PIN codes across India.
-- Deployed on Cloudflare Workers edge runtime and Cloudflare D1 serverless SQLite for ultra-low latency queries.
+*Comprehensive Indian Postal Directory, Mapping Platform & Edge REST API*
+
+SHRTX Pincode is an independently engineered Indian postal information platform, geographic mapping service, and developer API operating at `https://pincode.shrtx.in`. Deployed on Cloudflare Workers edge runtime and Cloudflare D1 serverless SQLite, the platform indexes thousands of post offices, delivery divisions, taluks, and geographic coordinates spanning every state and union territory across India.
+
+Finding dependable, up-to-date Indian postal code data has historically been hindered by slow, ad-cluttered websites and unreliable web directories. SHRTX Pincode solves this by offering a lightweight, mobile-optimized public directory paired with an enterprise-grade REST API designed specifically for e-commerce checkouts, logistics routing, address autofill, and postal boundary verification.
+
+The underlying architecture relies on a normalized 25-table database running on Cloudflare D1. Because the database executes at Cloudflare edge nodes globally, queries resolve within milliseconds of the requesting client. Frequently accessed PIN codes are stored in Cloudflare KV edge cache, ensuring sub-10ms response latencies for high-throughput enterprise integrations. The frontend incorporates interactive Leaflet maps using OpenStreetMap tiles with zero tracking cookies, providing clean geographic visualization of post office locations and administrative coverage areas.
+
+- **Domain**: [https://pincode.shrtx.in](https://pincode.shrtx.in) | **API**: [https://pincode.shrtx.in/api](https://pincode.shrtx.in/api)
+- **Architecture**: Cloudflare Workers, Cloudflare D1 (25-table SQLite schema), Cloudflare KV Cache, Astro, Leaflet
+- **Key Features**: 6-digit PIN code lookup, office prefix autocomplete, delivery status indicators, radius-based nearby office discovery, developer management console.
+
+---
 
 ### 💬 [SHRTX Discuss](https://discuss.shrtx.in)
 *Transparent Community & Developer Collaboration Hub*
